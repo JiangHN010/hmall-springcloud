@@ -1,0 +1,31 @@
+22:41:28:013  INFO 22436 --- [main] com.hmall.HMallApplication               : Starting HMallApplication using Java 11.0.28 on DESKTOP-HLEBAA5 with PID 22436 (D:\code\hm-shop\hmall\hm-service\target\classes started by 23132 in D:\code\hm-shop\hmall)
+22:41:28:023 DEBUG 22436 --- [main] com.hmall.HMallApplication               : Running with Spring Boot v2.7.12, Spring v5.3.27
+22:41:28:023  INFO 22436 --- [main] com.hmall.HMallApplication               : The following 1 profile is active: "local"
+22:41:30:453  INFO 22436 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+22:41:30:458  INFO 22436 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+22:41:30:499  INFO 22436 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+22:41:31:236  INFO 22436 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+22:41:31:241  INFO 22436 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+22:41:31:241  INFO 22436 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.75]
+22:41:31:415  INFO 22436 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+22:41:31:416  INFO 22436 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3330 ms
+22:41:35:001  INFO 22436 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:41:35:527  INFO 22436 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+22:41:35:527  INFO 22436 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:41:35:527  INFO 22436 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:41:35:561  INFO 22436 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:41:35:766  INFO 22436 --- [main] com.hmall.HMallApplication               : Started HMallApplication in 8.425 seconds (JVM running for 17.305)
+22:41:40:992  INFO 16576 --- [main] com.hmall.HMallApplication               : Starting HMallApplication using Java 11.0.28 on DESKTOP-HLEBAA5 with PID 16576 (D:\code\hm-shop\hmall\hm-service\target\classes started by 23132 in D:\code\hm-shop\hmall)
+22:41:40:992 DEBUG 16576 --- [main] com.hmall.HMallApplication               : Running with Spring Boot v2.7.12, Spring v5.3.27
+22:41:41:001  INFO 16576 --- [main] com.hmall.HMallApplication               : The following 1 profile is active: "local"
+22:41:43:089  INFO 16576 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+22:41:43:091  INFO 16576 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+22:41:43:130  INFO 16576 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+22:41:43:778  INFO 16576 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+22:41:43:950  INFO 16576 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2862 ms
+22:41:46:368  INFO 16576 --- [main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+22:41:46:864  INFO 16576 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+22:41:46:865  INFO 16576 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+22:41:46:868  INFO 16576 --- [main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+22:41:46:907  INFO 16576 --- [main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+22:41:47:144  INFO 16576 --- [main] com.hmall.HMallApplication               : Started HMallApplication in 7.351 seconds (JVM running for 9.357)
